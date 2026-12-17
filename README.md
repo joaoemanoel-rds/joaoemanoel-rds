@@ -26,4 +26,5 @@
 <code><img height="20" src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/CSS.svg"></code>
 <code><img height="20" src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/JavaScript.svg"></code>
 
+[![Anurag's GitHub stats](https://github-stats-extended.vercel.app/apijoaoemanoel-rds=anuraghazra)](https://github.com/stats-organization/github-stats-extended)
 </div>
