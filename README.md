@@ -20,7 +20,7 @@
 
 <img align="right" alt="GIF" src="https://tenor.com/GPNj.gif" />
 
- - Contact Me: [joaoemanoel0608@gmail.com](mailto:joaoemanoel0608@gmail.com);
+<div class="tenor-gif-embed" data-postid="7786527" data-share-method="host" data-aspect-ratio="1.5" data-width="100%"><a href="https://tenor.com/view/angus-gif-7786527">Angus GIF</a>from <a href="https://tenor.com/search/angus-gifs">Angus GIFs</a></div> <script type="text/javascript" async src="https://tenor.com/embed.js"></script>
  <br>
 
 **Languages and Tools:**
