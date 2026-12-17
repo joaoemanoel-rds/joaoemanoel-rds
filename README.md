@@ -1,7 +1,7 @@
 <h1>Hey there!. <img src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExaGFteGd1OThwa3pqbTBhaGFpMXBjZjhwMXo1YXV5YTdsNjI5anE2cCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/FZcSYI9o2cAaC49uuP/giphy.gif" width="60"/></h1>
 
 <p align="left">
-<a href="https://www.linkedin.com/in/joaoemanoelrs/" target="_blank"><img height="30" src="https://imgur.com/a/0wBhxBp"></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="https://www.linkedin.com/in/joaoemanoelrs/" target="_blank"><img height="30" src="https://imgur.com/gallery/linkylogo-QRaaAm7"></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 
 <br>
 
