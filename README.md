@@ -18,7 +18,7 @@
 <!-- https://media.giphy.com/media/SWoSkN6DxTszqIKEqv/giphy.gif -->
 <!-- <img align="right" height="250" width="400" alt="GIF" src="https://miro.medium.com/max/1360/1*IRGHmiGsa16stedQvIaZfw.gif" /> -->
 
-<img align="right" alt="GIF" src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExMTFtNGc4anAyZ2Jha2QxejVocDJrY3Boc3JrZGhwbTdubmhraDM2ZSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/5eDoYoAnu5qrS/giphy.gif" width="1000" />
+<img align="right" alt="GIF" src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExMTFtNGc4anAyZ2Jha2QxejVocDJrY3Boc3JrZGhwbTdubmhraDM2ZSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/5eDoYoAnu5qrS/giphy.gif" width="600" />
 
  <br>
 
